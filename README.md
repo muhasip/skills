@@ -1,14 +1,14 @@
-# Accounting Workflow Skills
+# Muhasebe İş Akışı Becerileri
 
-Vendor-neutral Agent Skills for routine accounting work. Each folder explains when to use a workflow, what to verify, and how to present the result.
+Günlük muhasebe işleri için üründen bağımsız Türkçe beceriler. Her beceri hangi istekte kullanılacağını, hangi bilgilerin doğrulanacağını ve sonucun nasıl sunulacağını açıklar.
 
-| Skill | Use it to |
+| Beceri | Kullanım amacı |
 | --- | --- |
-| [Invoice intake](skills/invoice-intake/SKILL.md) | Extract invoice and receipt details, resolve gaps, and prepare a reviewable accounting draft. |
-| [Receivables aging](skills/receivables-aging/SKILL.md) | Find overdue and upcoming customer receivables and connect totals to their source records. |
-| [Payables aging](skills/payables-aging/SKILL.md) | Identify supplier bills that are overdue, due soon, or missing a due date. |
-| [Cash flow review](skills/cash-flow-review/SKILL.md) | Review current balances, recent movements, and expected cash flow by currency. |
-| [Expense variance review](skills/expense-variance-review/SKILL.md) | Find the recorded drivers of a spending change between comparable periods. |
-| [Customer account review](skills/customer-account-review/SKILL.md) | Prepare a customer account briefing from balances, movements, and expected collections. |
+| [Fatura ve fiş işleme](skills/invoice-intake/SKILL.md) | Belgedeki bilgileri oku, eksikleri belirle ve incelemeye hazır bir taslak oluştur. |
+| [Alacakların vade analizi](skills/receivables-aging/SKILL.md) | Açık müşteri alacaklarını vadelerine göre göster ve toplamları ilgili kayıtlara bağla. |
+| [Borçların vade analizi](skills/payables-aging/SKILL.md) | Geciken, yakında vadesi gelecek ve vadesi belirtilmemiş tedarikçi borçlarını belirle. |
+| [Nakit akışı incelemesi](skills/cash-flow-review/SKILL.md) | Güncel bakiyeyi, gerçekleşen hareketleri ve beklenen nakit akışını döviz bazında incele. |
+| [Gider karşılaştırması](skills/expense-variance-review/SKILL.md) | Karşılaştırılabilir dönemlerde gideri değiştiren kategori ve belgeleri bul. |
+| [Cari hesap özeti](skills/customer-account-review/SKILL.md) | Bakiye, son hareket, açık belge ve ödeme planını bir cari için özetle. |
 
-Install the complete skill folder through the client’s documented Agent Skills workflow. Live results require an authorized accounting connection and the corresponding tools. Examples are fictional. The skills contain instructions and can be read before installation.
+Kullandığınız uygulamanın beceri yükleme adımlarını izleyerek ilgili beceri klasörünün tamamını ekleyin. Canlı veriyle çalışmak için yetkili bir muhasebe bağlantısı ve ilgili araçlar gerekir. Örnekler kurgusaldır. Beceri dosyalarını kurulumdan önce inceleyebilirsiniz.

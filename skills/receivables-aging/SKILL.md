@@ -1,14 +1,14 @@
 ---
 name: receivables-aging
-description: Review open customer receivables by due date, currency, and customer. Use for overdue invoices, aging buckets, expected amounts by invoice due date, and follow-up priorities.
+description: Açık müşteri alacaklarını vade, para birimi ve cariye göre inceler. Geciken faturalar, gecikme aralıkları, yaklaşan vadeler ve tahsilat önceliği sorulduğunda kullan.
 ---
 
-# Receivables aging
+# Alacakların vade analizi
 
-- For “who is overdue?”, start with outstanding sales balances due before the accounting date. Use the requested date range when supplied. Explain the date used to calculate days overdue.
-- Read the open receivables report. Group past-due amounts into 1–30, 31–60, 61–90, and over 90 days when available. Keep due today, upcoming, undated, and amounts awaiting reconciliation separate.
-- Use outstanding amounts after recorded allocations. Show scheduled installments and the genuinely unplanned remainder once. Keep planned due dates separate from the original invoice due date. Keep currencies separate.
-- Give totals with customer, document, due date, and balance details. Link to the source or relevant record when returned by the accounting tool. State when the detailed list is shorter than the full report.
-- If the request is about forecast cash receipts, use scheduled collections. An overdue invoice can be outstanding even when its collection date is unknown.
+- Geciken alacak sorusunda muhasebe tarihinden önce vadesi dolmuş açık satış bakiyelerini getir. Kullanıcı dönem verdiyse o dönemi uygula. Gecikme gününün hangi tarihe göre hesaplandığını belirt.
+- Veri uygunsa gecikmeleri 1–30, 31–60, 61–90 ve 90 günden uzun olarak grupla. Bugün vadesi gelen, yaklaşan, vadesi belirsiz ve eşleştirme bekleyen tutarları ayrı göster.
+- Tahsilat kayıtları düşüldükten sonra açık kalan tutarı kullan. Planlı taksitleri ve plan dışında kalan tutarı birer kez say. Taksit tarihi ile faturanın kendi vadesini ayrı göster. Döviz toplamlarını birleştirme.
+- Toplamların yanında cari, belge, vade ve açık tutarı göster. Araç bağlantı döndürüyorsa ilgili kaynağa veya kayda yönlendir. Ayrıntı listesi kısaltıldıysa belirt.
+- Beklenen para girişi sorulduğunda tahsilat planını kullan. Gecikmiş bir faturanın tahsilat tarihi belirsiz olabilir.
 
-Example prompt: “Vadesi geçmiş alacakları gün aralığına göre göster, en eski faturaları açabileceğim bağlantıları ver.”
+> Vadesi geçmiş alacakları gecikme süresine göre göster. En eski faturaların bağlantılarını da ver.

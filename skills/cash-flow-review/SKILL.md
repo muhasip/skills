@@ -1,13 +1,13 @@
 ---
 name: cash-flow-review
-description: Explain current cash and bank balances, recorded movements, planned collections, and planned payments by currency. Use for short-term cash availability and end-of-period projections.
+description: Güncel kasa ve banka bakiyelerini, kaydedilen hareketleri ve planlanan tahsilat ile ödemeleri döviz bazında açıklar. Kısa vadeli nakit durumu ve dönem sonu tahmini sorulduğunda kullan.
 ---
 
-# Cash flow review
+# Nakit akışı incelemesi
 
-- State the accounting date and reporting period. Distinguish the ledger balance, an available bank-reported balance, and recorded inflows and outflows.
-- When projecting from a current ledger balance, add only future expected collections and subtract future expected payments. Recent posted movements explain how the current balance was reached. Today’s open, overdue, unplanned, and unresolved amounts need separate labels when available.
-- Keep currencies separate. Present a projected balance as conditional on recorded plans. If the tool lacks a confirmed opening balance or reports incomplete data, leave that part of the projection unavailable.
-- Report the largest expected shortfall first within each currency, followed by the relevant date, planned movements, and links returned by the source tool.
+- Muhasebe tarihini ve rapor dönemini belirt. Kayıtlı bakiyeyi, bankadan alınan son bakiyeyi ve gerçekleşen para giriş çıkışlarını ayrı göster.
+- Güncel bakiyeden tahmin yaparken yalnız gelecek tahsilatları ekle ve gelecek ödemeleri düş. Gerçekleşen hareketleri güncel bakiyeye nasıl ulaşıldığını açıklamak için kullan. Bugüne ait açık, gecikmiş, plansız ve eşleştirme bekleyen tutarları veri uygunsa ayrı göster.
+- Dövizleri toplama. Tahmini bakiyenin mevcut planlara bağlı olduğunu belirt. Açılış bakiyesi doğrulanamıyor veya veri eksikse ilgili tahmini boş bırak.
+- Her dövizde varsa beklenen açığı önce göster. Ardından ilgili tarihi, planlı hareketleri ve aracın döndürdüğü kaynak bağlantılarını ver.
 
-Example prompt: “Hafta sonuna kadar mevcut bakiyemle ödeme planını karşılayabiliyor muyum? Sadece EUR.”
+> Hafta sonuna kadar mevcut bakiyemle ödeme planını karşılayabiliyor muyum? Sadece EUR.

@@ -1,14 +1,14 @@
 ---
 name: payables-aging
-description: Review open supplier bills by due date, currency, and supplier. Use for amounts owed this week or next week, overdue bills, and bills with no due date.
+description: Açık tedarikçi borçlarını vade, para birimi ve cariye göre inceler. Bu hafta veya gelecek hafta ödenecek, vadesi geçmiş ya da vadesi belirtilmemiş borçlar sorulduğunda kullan.
 ---
 
-# Payables aging
+# Borçların vade analizi
 
-- Identify the requested payment window. Treat “this week” as the current business calendar week using the connected accounting system’s dates. Present old overdue balances separately from the current window.
-- Read outstanding purchase amounts and available installment information. Include partially paid bills at their remaining amount. A bill with installments contributes its scheduled portions and any residual amount only once.
-- Put amounts with unknown due dates or unresolved allocations in separate groups. Keep each currency separate and show the dates and sources used.
-- Summarize by currency and give the supplier, bill reference, due date, and amount for the next items. Use record or report links returned by the tool.
-- If the user asks to pay a bill, carry the selected bill into the accounting system’s existing review flow. Keep the report and payment authorization distinct.
+- İstenen ödeme dönemini belirle. “Bu hafta” için bağlı muhasebe sisteminin takvim haftasını kullan. Önceden gecikmiş borçları haftanın vadelerinden ayrı göster.
+- Alış faturalarının açık tutarlarını ve varsa taksitleri getir. Kısmen ödenmiş faturayı kalan tutarıyla göster. Taksitli bir faturada planlanan parçaları ve plan dışı kalanı birer kez say.
+- Vadesi bilinmeyen veya ödeme bağlantısı kesinleşmemiş tutarları ayrı grupla. Her dövizi kendi tutarıyla ve kullanılan dönemle göster.
+- Döviz bazında toplamı, ardından yaklaşan ödemelerin tedarikçisini, belge numarasını, vadesini ve tutarını ver. Araç kayıt veya rapor bağlantısı sağlıyorsa ekle.
+- Kullanıcı bir faturayı ödemek isterse seçilen faturayı muhasebe uygulamasının mevcut inceleme akışına taşı. Ödeme onayı ayrı bir kullanıcı işlemidir.
 
-Example prompt: “Bu hafta hangi tedarikçilere ödeme var? Gecikenleri ayrı göster.”
+> Bu hafta hangi tedarikçilere ödeme var? Gecikenleri ayrı göster.
