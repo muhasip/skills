@@ -9,5 +9,7 @@
   },
   "homepage": "https://muhasip.tr/asistan",
   "repository": "https://github.com/muhasip/skills",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://muhasip.tr/privacy-policy"
 }
