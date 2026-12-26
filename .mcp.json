@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "muhasip": {
+      "type": "http",
+      "url": "https://core.muhasip.pro/muhasip-assistant-mcp/claude"
+    }
+  }
+}

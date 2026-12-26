@@ -1,0 +1,13 @@
+{
+  "name": "muhasip",
+  "displayName": "Muhasip",
+  "version": "1.1.1",
+  "description": "Muhasip bağlantısıyla açık alacak ve borçları, nakit akışını, giderleri ve cari hesapları Türkçe inceleyin. Fatura ve fişlerden incelemeye hazır alış taslağı oluşturun.",
+  "author": {
+    "name": "Backhub",
+    "url": "https://muhasip.tr"
+  },
+  "homepage": "https://muhasip.tr/asistan",
+  "repository": "https://github.com/muhasip/skills",
+  "license": "MIT"
+}

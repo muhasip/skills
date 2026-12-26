@@ -1,6 +1,6 @@
-# Muhasebe İş Akışı Becerileri
+# Muhasip Claude eklentisi
 
-Günlük muhasebe işleri için üründen bağımsız Türkçe beceriler. Her beceri hangi istekte kullanılacağını, hangi bilgilerin doğrulanacağını ve sonucun nasıl sunulacağını açıklar.
+Bu eklenti, altı Türkçe muhasebe becerisini ve Muhasip bağdaştırıcısını bir araya getirir. Claude’da günlük finans sorularını sormak, gider değişimlerini incelemek ve bir faturanın ya da fişin incelemeye hazır taslağını oluşturmak için kullanabilirsiniz. Her beceri hangi bilgilerin doğrulanacağını ve sonucun nasıl sunulacağını açıklar.
 
 | Beceri | Kullanım amacı |
 | --- | --- |
@@ -11,4 +11,14 @@ Günlük muhasebe işleri için üründen bağımsız Türkçe beceriler. Her be
 | [Gider karşılaştırması](skills/expense-variance-review/SKILL.md) | Karşılaştırılabilir dönemlerde gideri değiştiren kategori ve belgeleri bul. |
 | [Cari hesap özeti](skills/customer-account-review/SKILL.md) | Bakiye, son hareket, açık belge ve ödeme planını bir cari için özetle. |
 
-Kullandığınız uygulamanın beceri yükleme adımlarını izleyerek ilgili beceri klasörünün tamamını ekleyin. Canlı veriyle çalışmak için yetkili bir muhasebe bağlantısı ve ilgili araçlar gerekir. Örnekler kurgusaldır. Beceri dosyalarını kurulumdan önce inceleyebilirsiniz.
+## Claude’da kullanım
+
+1. Eklentiyi Claude’a ekleyin ve **Bağdaştırıcılar** bölümünden Muhasip’i bağlayın.
+2. Muhasip hesabınızla oturum açın ve erişim vermek istediğiniz firmayı seçin.
+3. Sohbette “Vadesi geçmiş alacaklarım nedir?” veya “Bu ay giderlerim geçen aya göre nasıl değişti?” diye sorun.
+
+Sonuçlar seçtiğiniz firmanın, şubenin ve kullanıcının yetkilerine göre döner. Belgeden hazırlanan taslağı Muhasip’te açıp inceleyebilirsiniz. Kayıt, uygulamadaki **Kaydet** adımında onaylanır. Örnekler kurgusaldır.
+
+[Muhasip’in Claude Dizinindeki bağdaştırıcısı](https://claude.ai/directory/muhasip) · [Kullanım kılavuzu](https://muhasip.tr/asistan) · [Gizlilik](https://muhasip.tr/privacy-policy) · [Destek](https://muhasip.tr/iletisim)
+
+Bu depodaki beceriler ve eklenti yapılandırması [MIT lisansı](LICENSE) ile yayımlanır.
