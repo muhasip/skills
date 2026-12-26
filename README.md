@@ -15,10 +15,14 @@ Bu eklenti, altı Türkçe muhasebe becerisini ve Muhasip bağdaştırıcısın�
 
 1. Eklentiyi Claude’a ekleyin ve **Bağdaştırıcılar** bölümünden Muhasip’i bağlayın.
 2. Muhasip hesabınızla oturum açın ve erişim vermek istediğiniz firmayı seçin.
-3. Sohbette “Vadesi geçmiş alacaklarım nedir?” veya “Bu ay giderlerim geçen aya göre nasıl değişti?” diye sorun.
+3. Sohbette “Kasa ve banka bakiyelerim nedir?”, “Önümüzdeki hafta ne kadar tahsilat bekliyoruz?” veya “Bu ay giderlerim geçen aya göre nasıl değişti?” diye sorun.
 
 Sonuçlar seçtiğiniz firmanın, şubenin ve kullanıcının yetkilerine göre döner. Belgeden hazırlanan taslağı Muhasip’te açıp inceleyebilirsiniz. Kayıt, uygulamadaki **Kaydet** adımında onaylanır. Örnekler kurgusaldır.
 
-[Muhasip’in Claude Dizinindeki bağdaştırıcısı](https://claude.ai/directory/muhasip) · [Kullanım kılavuzu](https://muhasip.tr/asistan) · [Gizlilik](https://muhasip.tr/privacy-policy) · [Destek](https://muhasip.tr/iletisim)
+Bir sorgu yetki hatası verirse Claude’daki Muhasip bağlantısını yenileyin ve doğru firmayı seçtiğinizi kontrol edin. Görünen araçlar Muhasip hesabınızın yetkilerine göre değişir.
+
+Sorguyu yorumlamak gerektiğinde Muhasip bağdaştırıcısı sorgu metnini ve gerekli sınırlı bağlamı OpenAI API’ye iletebilir. Ayrıntılar ve saklama süreleri [Claude eklentisi için gizlilik açıklamasında](PRIVACY.md) yer alır.
+
+[Muhasip’in Claude Dizinindeki bağdaştırıcısı](https://claude.ai/directory/muhasip) · [Kullanım kılavuzu](https://muhasip.tr/asistan) · [Muhasip gizlilik politikası](https://muhasip.tr/privacy-policy) · [Destek](https://muhasip.tr/iletisim)
 
 Bu depodaki beceriler ve eklenti yapılandırması [MIT lisansı](LICENSE) ile yayımlanır.
